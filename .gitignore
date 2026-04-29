@@ -12,6 +12,8 @@ env/
 venv/
 ENV/
 backend/.env
+backend/.vscode
+backend/__pycache__
 # Flask instance folder
 instance/
 .webassets-cache
